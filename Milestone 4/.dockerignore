@@ -1,0 +1,15 @@
+.git
+.gitignore
+.env
+*.db
+*.db-wal
+*.db-shm
+*.pkl
+*.ipynb
+*.pptx
+*.pdf
+README.md
+taught_questions.csv
+__pycache__
+*.pyc
+screenshots/

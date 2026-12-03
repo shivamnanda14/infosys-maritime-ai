@@ -1,0 +1,36 @@
+# Web and security
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+PyJWT==2.10.1
+bcrypt==4.2.1
+requests==2.32.3
+httpx==0.28.1
+
+# Data and ML
+pandas==2.2.3
+numpy==1.26.4
+scipy==1.14.1
+scikit-learn==1.6.1
+vaderSentiment==3.3.2
+
+# Agents
+langgraph==0.2.62
+
+# AI models and RAG
+torch==2.5.1
+transformers==4.48.1
+accelerate==1.3.0
+sentence-transformers==3.4.1
+sentencepiece==0.2.0
+huggingface_hub==0.28.1
+hf_transfer==0.1.9
+langdetect==1.0.9
+
+# GPU quantization (used in LITE GPU mode)
+bitsandbytes==0.45.1
+
+# Documents and charts
+pdfplumber==0.11.5
+reportlab==4.2.5
+matplotlib==3.10.0

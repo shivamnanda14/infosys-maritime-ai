@@ -1,0 +1,27 @@
+services:
+  app:
+    build: .
+    container_name: freightquote-ai
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      - APP_KIND=${APP_KIND:-Freight}
+      - AI_MODE=${AI_MODE:-auto}
+      - APP_DATA_DIR=/data
+      - HF_HOME=/cache/huggingface
+    volumes:
+      - app_data:/data
+      - hf_cache:/cache/huggingface
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/ready"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    restart: unless-stopped
+
+volumes:
+  app_data:
+  hf_cache:
