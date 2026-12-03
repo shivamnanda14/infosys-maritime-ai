@@ -18,7 +18,7 @@ FreightQuote AI runs as a reproducible FastAPI + SQLite + Hybrid RAG container (
 ### Quick Start (CPU / Laptop `OFF` or `AUTO` Mode)
 
 ```bash
-cd Milestone4
+cd "Milestone 4"
 cp .env.example .env
 docker compose up --build
 ```
@@ -62,9 +62,9 @@ Curated and bulk-imported **`taught_questions.csv`** (**220 unique maritime doma
 
 | Screenshot | Description |
 | :--- | :--- |
-| ![Docker Startup](screenshots/01_docker_up.jpg) | **`01_docker_up.jpg`** — `docker compose up` running in `OFF` mode with `200 OK` `/api/ready` health checks |
-| ![System Check](screenshots/02_system_check_off.jpg) | **`02_system_check_off.jpg`** — Admin → System check verifying `AI_MODE=OFF`, LLM/NLLB disabled, and 0 critical errors |
-| ![Teach Copilot 220](screenshots/03_teach_copilot_200.jpg) | **`03_teach_copilot_200.jpg`** — Admin → Teach Copilot showing `220 / 200` taught questions and `25/25` test pass rate |
-| ![Live Copilot Q&A](screenshots/04_copilot_qa_off.jpg) | **`04_copilot_qa_off.jpg`** — AI Copilot answering both a taught definition (`0.0s`) and a live SQL congestion query with chart |
-| ![Insights Before](screenshots/05a_copilot_insights_before.jpg) | **`05a_copilot_insights_before.jpg`** — Copilot Insights baseline before tuning (`28%` answered, `72%` unanswered) |
-| ![Insights After](screenshots/05b_copilot_insights_after.jpg) | **`05b_copilot_insights_after.jpg`** — Copilot Insights after tuning (`76.6%` cumulative answered, `51` taught hits) |
+| ![Docker Startup](screenshots/01_docker_up.jpg.png) | **`01_docker_up.jpg.png`** — `docker compose up` running in `OFF` mode with `200 OK` `/api/ready` health checks |
+| ![System Check](screenshots/02_system_check_off.jpg.png) | **`02_system_check_off.jpg.png`** — Admin → System check verifying `AI_MODE=OFF`, LLM/NLLB disabled, and 0 critical errors |
+| ![Teach Copilot 220](screenshots/03_teach_copilot_200.jpg.png) | **`03_teach_copilot_200.jpg.png`** — Admin → Teach Copilot showing `220 / 200` taught questions and `25/25` test pass rate |
+| ![Live Copilot Q&A](screenshots/04_copilot_qa_off.jpg.png) | **`04_copilot_qa_off.jpg.png`** — AI Copilot answering both a taught definition (`0.0s`) and a live SQL congestion query with chart |
+| ![Insights Before](screenshots/05a_copilot_insights_before.jpg.png) | **`05a_copilot_insights_before.jpg.png`** — Copilot Insights baseline before tuning (`28%` answered, `72%` unanswered) |
+| ![Insights After](screenshots/05b_copilot_insights_after.jpg.png) | **`05b_copilot_insights_after.jpg.png`** — Copilot Insights after tuning (`76.6%` cumulative answered, `51` taught hits) |
